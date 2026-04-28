@@ -1,0 +1,8 @@
+fastapi==0.111.0
+uvicorn==0.29.0
+firebase-admin==6.5.0
+python-dotenv==1.0.1
+python-multipart==0.0.9
+Pillow==10.3.0
+pytesseract==0.3.10
+python-jose==3.3.0
